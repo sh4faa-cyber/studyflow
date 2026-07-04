@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin CMS - StudyFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="overflow-x-hidden bg-[#F9F7F2] text-[#1F2937] antialiased">
+    <div class="min-h-screen lg:flex">
+      <aside class="border-b border-[#E5E7EB] bg-white lg:fixed lg:inset-y-0 lg:w-72 lg:border-b-0 lg:border-r">
+        <div class="flex items-center justify-between px-4 py-4 sm:px-6 lg:block lg:px-6">
+          <a href="../landing/index.html" class="flex items-center gap-3" aria-label="StudyFlow home">
+            <span class="flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#EAF4FF] text-lg font-semibold">S</span>
+            <span class="text-lg font-semibold">StudyFlow</span>
+          </a>
+          <span class="rounded-full bg-[#EAF4FF] px-3 py-1 text-xs font-semibold lg:mt-8 lg:inline-flex">Admin CMS</span>
+        </div>
+
+        <nav class="flex gap-2 overflow-x-auto px-4 pb-4 text-sm font-medium text-[#6B7280] sm:px-6 lg:mt-8 lg:block lg:space-y-2 lg:overflow-visible lg:px-6" aria-label="CMS navigation">
+          <a href="#dashboard" class="whitespace-nowrap rounded-[12px] bg-[#EAF4FF] px-4 py-3 text-[#1F2937] lg:flex">Dashboard</a>
+          <a href="#users" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">Users</a>
+          <a href="#landing-content" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">Landing Content</a>
+          <a href="#faq" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">FAQ</a>
+          <a href="#testimonials" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">Testimonials</a>
+          <a href="#features" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">Features</a>
+          <a href="#settings" class="whitespace-nowrap rounded-[12px] px-4 py-3 transition hover:bg-[#F9F7F2] hover:text-[#1F2937] lg:flex">Settings</a>
+        </nav>
+      </aside>
+
+      <main class="lg:ml-72 lg:flex-1">
+        <header class="border-b border-[#E5E7EB] bg-white">
+          <div class="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
+            <div>
+              <p class="text-sm font-semibold uppercase text-[#6B7280]">Admin CMS</p>
+              <h1 class="mt-2 text-3xl font-semibold tracking-normal">Manage StudyFlow content</h1>
+            </div>
+            <div class="flex flex-col gap-3 sm:flex-row">
+              <a href="../landing/index.html" class="inline-flex justify-center rounded-[12px] border border-[#E5E7EB] bg-white px-5 py-3 text-sm font-semibold transition hover:border-[#7DB7FF]">Preview Site</a>
+              <button type="button" class="rounded-[12px] bg-[#7DB7FF] px-5 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Publish Changes</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="mx-auto max-w-7xl space-y-8 px-4 py-8 sm:px-6 lg:px-8">
+          <section id="dashboard" class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            <article class="rounded-[16px] border border-[#E5E7EB] bg-white p-6">
+              <p class="text-sm font-semibold text-[#6B7280]">Users</p>
+              <p class="mt-4 text-3xl font-semibold">1,284</p>
+              <p class="mt-2 text-sm text-[#6B7280]">42 new this week</p>
+            </article>
+            <article class="rounded-[16px] border border-[#E5E7EB] bg-white p-6">
+              <p class="text-sm font-semibold text-[#6B7280]">Landing Sections</p>
+              <p class="mt-4 text-3xl font-semibold">8</p>
+              <p class="mt-2 text-sm text-[#6B7280]">All visible</p>
+            </article>
+            <article class="rounded-[16px] border border-[#E5E7EB] bg-white p-6">
+              <p class="text-sm font-semibold text-[#6B7280]">FAQ Items</p>
+              <p class="mt-4 text-3xl font-semibold">6</p>
+              <p class="mt-2 text-sm text-[#6B7280]">2 pending review</p>
+            </article>
+            <article class="rounded-[16px] border border-[#E5E7EB] bg-white p-6">
+              <p class="text-sm font-semibold text-[#6B7280]">Testimonials</p>
+              <p class="mt-4 text-3xl font-semibold">9</p>
+              <p class="mt-2 text-sm text-[#6B7280]">5 published</p>
+            </article>
+          </section>
+
+          <section id="users" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+              <div>
+                <p class="text-sm font-semibold uppercase text-[#6B7280]">Users</p>
+                <h2 class="mt-2 text-2xl font-semibold tracking-normal">Student accounts</h2>
+              </div>
+              <button type="button" class="rounded-[12px] bg-[#7DB7FF] px-4 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Add User</button>
+            </div>
+
+            <div class="mt-6 overflow-hidden rounded-[16px] border border-[#E5E7EB]">
+              <div class="hidden grid-cols-[1fr_1fr_0.7fr_0.8fr] gap-4 border-b border-[#E5E7EB] bg-[#F9F7F2] px-5 py-4 text-sm font-semibold text-[#6B7280] md:grid">
+                <span>Name</span>
+                <span>Email</span>
+                <span>Status</span>
+                <span>Actions</span>
+              </div>
+              <article class="grid gap-4 border-b border-[#E5E7EB] px-5 py-5 md:grid-cols-[1fr_1fr_0.7fr_0.8fr] md:items-center">
+                <p class="font-semibold">Maya Putri</p>
+                <p class="text-sm text-[#6B7280]">maya@example.com</p>
+                <span class="w-fit rounded-full bg-[#EAF4FF] px-3 py-1 text-xs font-semibold">Active</span>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">View</button>
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">Suspend</button>
+                </div>
+              </article>
+              <article class="grid gap-4 border-b border-[#E5E7EB] px-5 py-5 md:grid-cols-[1fr_1fr_0.7fr_0.8fr] md:items-center">
+                <p class="font-semibold">Rafi Mahendra</p>
+                <p class="text-sm text-[#6B7280]">rafi@example.com</p>
+                <span class="w-fit rounded-full bg-[#F9F7F2] px-3 py-1 text-xs font-semibold">Pending</span>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">View</button>
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">Approve</button>
+                </div>
+              </article>
+              <article class="grid gap-4 px-5 py-5 md:grid-cols-[1fr_1fr_0.7fr_0.8fr] md:items-center">
+                <p class="font-semibold">Nadia Sari</p>
+                <p class="text-sm text-[#6B7280]">nadia@example.com</p>
+                <span class="w-fit rounded-full bg-[#EAF4FF] px-3 py-1 text-xs font-semibold">Active</span>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">View</button>
+                  <button type="button" class="rounded-[12px] border border-[#E5E7EB] px-3 py-2 text-sm font-semibold">Suspend</button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section id="landing-content" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+            <div class="max-w-3xl">
+              <p class="text-sm font-semibold uppercase text-[#6B7280]">Landing Content</p>
+              <h2 class="mt-2 text-2xl font-semibold tracking-normal">Hero and CTA copy</h2>
+              <p class="mt-3 text-sm leading-6 text-[#6B7280]">Static controls for landing page content management.</p>
+            </div>
+
+            <form class="mt-8 grid gap-5 md:grid-cols-2" action="#" method="post">
+              <div>
+                <label for="hero-title" class="block text-sm font-semibold">Hero title</label>
+                <input id="hero-title" name="hero-title" type="text" value="StudyFlow" class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" />
+              </div>
+              <div>
+                <label for="cta-label" class="block text-sm font-semibold">CTA label</label>
+                <input id="cta-label" name="cta-label" type="text" value="Start Learning" class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" />
+              </div>
+              <div class="md:col-span-2">
+                <label for="hero-copy" class="block text-sm font-semibold">Hero supporting copy</label>
+                <textarea id="hero-copy" name="hero-copy" rows="4" class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]">A minimalist study workspace for capturing learning notes, staying focused with Pomodoro sessions, and seeing progress without visual noise.</textarea>
+              </div>
+              <div class="md:col-span-2">
+                <button type="submit" class="rounded-[12px] bg-[#7DB7FF] px-5 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Save Content</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="grid gap-8 xl:grid-cols-2">
+            <div id="faq" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm font-semibold uppercase text-[#6B7280]">FAQ</p>
+                  <h2 class="mt-2 text-2xl font-semibold tracking-normal">Questions</h2>
+                </div>
+                <button type="button" class="rounded-[12px] bg-[#7DB7FF] px-4 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Add FAQ</button>
+              </div>
+              <div class="mt-6 space-y-4">
+                <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                  <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                    <div>
+                      <h3 class="font-semibold">Does StudyFlow need a backend?</h3>
+                      <p class="mt-2 text-sm leading-6 text-[#6B7280]">The first phase is frontend only.</p>
+                    </div>
+                    <button type="button" class="rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+                  </div>
+                </article>
+                <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                  <div class="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                    <div>
+                      <h3 class="font-semibold">Is this mobile friendly?</h3>
+                      <p class="mt-2 text-sm leading-6 text-[#6B7280]">Yes, the UI is mobile first.</p>
+                    </div>
+                    <button type="button" class="rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <div id="testimonials" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm font-semibold uppercase text-[#6B7280]">Testimonials</p>
+                  <h2 class="mt-2 text-2xl font-semibold tracking-normal">Student stories</h2>
+                </div>
+                <button type="button" class="rounded-[12px] bg-[#7DB7FF] px-4 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Add Story</button>
+              </div>
+              <div class="mt-6 space-y-4">
+                <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                  <p class="text-sm leading-6 text-[#6B7280]">StudyFlow helps me start faster because my notes and timer are already in the same place.</p>
+                  <div class="mt-4 flex items-center justify-between gap-4">
+                    <p class="font-semibold">Maya</p>
+                    <span class="rounded-full bg-[#EAF4FF] px-3 py-1 text-xs font-semibold">Published</span>
+                  </div>
+                </article>
+                <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                  <p class="text-sm leading-6 text-[#6B7280]">The layout feels calm and keeps review sessions simple.</p>
+                  <div class="mt-4 flex items-center justify-between gap-4">
+                    <p class="font-semibold">Rafi</p>
+                    <span class="rounded-full bg-white px-3 py-1 text-xs font-semibold">Draft</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section id="features" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+              <div>
+                <p class="text-sm font-semibold uppercase text-[#6B7280]">Features</p>
+                <h2 class="mt-2 text-2xl font-semibold tracking-normal">Landing feature cards</h2>
+              </div>
+              <button type="button" class="rounded-[12px] bg-[#7DB7FF] px-4 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Add Feature</button>
+            </div>
+
+            <div class="mt-6 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+              <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">01</p>
+                <h3 class="mt-3 font-semibold">Learning Notes</h3>
+                <p class="mt-2 text-sm leading-6 text-[#6B7280]">Capture concepts and review cues.</p>
+                <button type="button" class="mt-5 rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+              </article>
+              <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">02</p>
+                <h3 class="mt-3 font-semibold">Pomodoro</h3>
+                <p class="mt-2 text-sm leading-6 text-[#6B7280]">Plan short focus sessions.</p>
+                <button type="button" class="mt-5 rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+              </article>
+              <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">03</p>
+                <h3 class="mt-3 font-semibold">Statistics</h3>
+                <p class="mt-2 text-sm leading-6 text-[#6B7280]">Track simple learning progress.</p>
+                <button type="button" class="mt-5 rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+              </article>
+              <article class="rounded-[16px] border border-[#E5E7EB] bg-[#F9F7F2] p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">04</p>
+                <h3 class="mt-3 font-semibold">Settings</h3>
+                <p class="mt-2 text-sm leading-6 text-[#6B7280]">Tune personal study habits.</p>
+                <button type="button" class="mt-5 rounded-[12px] border border-[#E5E7EB] bg-white px-3 py-2 text-sm font-semibold">Edit</button>
+              </article>
+            </div>
+          </section>
+
+          <section id="settings" class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.04)]">
+            <div class="max-w-2xl">
+              <p class="text-sm font-semibold uppercase text-[#6B7280]">Settings</p>
+              <h2 class="mt-2 text-2xl font-semibold tracking-normal">CMS preferences</h2>
+              <p class="mt-3 text-sm leading-6 text-[#6B7280]">Frontend-only controls for content publishing preferences.</p>
+            </div>
+
+            <form class="mt-8 grid gap-5 md:grid-cols-2" action="#" method="post">
+              <div>
+                <label for="site-name" class="block text-sm font-semibold">Site name</label>
+                <input id="site-name" name="site-name" type="text" value="StudyFlow" class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" />
+              </div>
+              <div>
+                <label for="admin-email" class="block text-sm font-semibold">Admin email</label>
+                <input id="admin-email" name="admin-email" type="email" value="admin@studyflow.local" class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" />
+              </div>
+              <label class="flex items-center gap-3 rounded-[16px] border border-[#E5E7EB] p-4 text-sm font-semibold">
+                <input type="checkbox" class="h-4 w-4 rounded border-[#E5E7EB] accent-[#7DB7FF]" checked />
+                Show testimonials on landing
+              </label>
+              <label class="flex items-center gap-3 rounded-[16px] border border-[#E5E7EB] p-4 text-sm font-semibold">
+                <input type="checkbox" class="h-4 w-4 rounded border-[#E5E7EB] accent-[#7DB7FF]" checked />
+                Show statistics on landing
+              </label>
+              <div class="md:col-span-2">
+                <button type="submit" class="rounded-[12px] bg-[#7DB7FF] px-5 py-3 text-sm font-semibold transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">Save Settings</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

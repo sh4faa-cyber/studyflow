@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account - StudyFlow</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen overflow-x-hidden bg-[#F9F7F2] text-[#1F2937] antialiased">
+    <main class="mx-auto grid min-h-screen max-w-7xl items-center gap-10 px-4 py-8 sm:px-6 sm:py-12 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
+      <section class="mx-auto w-full max-w-md">
+        <a href="../landing/index.html" class="mb-10 inline-flex items-center gap-3" aria-label="StudyFlow home">
+          <span class="flex h-10 w-10 items-center justify-center rounded-[12px] bg-[#EAF4FF] text-lg font-semibold">S</span>
+          <span class="text-lg font-semibold">StudyFlow</span>
+        </a>
+
+        <div class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.06)] sm:p-8">
+          <div>
+            <p class="text-sm font-semibold uppercase text-[#6B7280]">Start calm</p>
+            <h1 class="mt-3 text-3xl font-semibold tracking-normal">Create your account</h1>
+            <p class="mt-3 text-sm leading-6 text-[#6B7280]">Set up a focused space for notes, Pomodoro sessions, and progress.</p>
+          </div>
+
+          <form class="mt-8 space-y-5" action="#" method="post">
+            <div>
+              <label for="name" class="block text-sm font-semibold">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition placeholder:text-[#6B7280] focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" placeholder="Your name" />
+            </div>
+
+            <div>
+              <label for="email" class="block text-sm font-semibold">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition placeholder:text-[#6B7280] focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" placeholder="you@example.com" />
+            </div>
+
+            <div>
+              <label for="password" class="block text-sm font-semibold">Password</label>
+              <input id="password" name="password" type="password" autocomplete="new-password" required class="mt-2 w-full rounded-[12px] border border-[#E5E7EB] bg-white px-4 py-3 text-sm outline-none transition placeholder:text-[#6B7280] focus:border-[#7DB7FF] focus:ring-4 focus:ring-[#EAF4FF]" placeholder="Create a password" />
+            </div>
+
+            <label class="flex items-start gap-3 text-sm leading-6 text-[#6B7280]">
+              <input type="checkbox" name="terms" required class="mt-1 h-4 w-4 rounded border-[#E5E7EB] accent-[#7DB7FF]" />
+              <span>I agree to use StudyFlow as a frontend-only study workspace preview.</span>
+            </label>
+
+            <button type="submit" class="w-full rounded-[12px] bg-[#7DB7FF] px-5 py-3 text-sm font-semibold text-[#1F2937] transition hover:bg-[#5DA5F8] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#EAF4FF]">
+              Create Account
+            </button>
+          </form>
+
+          <p class="mt-6 text-center text-sm text-[#6B7280]">
+            Already have an account?
+            <a href="login.html" class="font-semibold text-[#1F2937] hover:text-[#5DA5F8]">Sign in</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="hidden lg:block">
+        <div class="rounded-[20px] border border-[#E5E7EB] bg-white p-6 shadow-[0_18px_45px_rgba(31,41,55,0.06)]">
+          <div class="rounded-[16px] bg-[#EAF4FF] p-6">
+            <p class="text-sm font-semibold uppercase text-[#6B7280]">Study setup</p>
+            <h2 class="mt-4 text-4xl font-semibold tracking-normal">A focused routine starts with one clear space.</h2>
+            <p class="mt-5 text-base leading-7 text-[#6B7280]">
+              Keep the first step simple: create an account, capture a note, and plan your next Pomodoro session.
+            </p>
+
+            <div class="mt-10 space-y-4">
+              <div class="rounded-[16px] bg-white p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">Step 01</p>
+                <p class="mt-2 font-semibold">Create your study profile</p>
+              </div>
+              <div class="rounded-[16px] bg-white p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">Step 02</p>
+                <p class="mt-2 font-semibold">Add your first learning note</p>
+              </div>
+              <div class="rounded-[16px] bg-white p-5">
+                <p class="text-sm font-semibold text-[#6B7280]">Step 03</p>
+                <p class="mt-2 font-semibold">Start a calm focus session</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
